@@ -4,11 +4,11 @@ Octopus Features
  
 * Ability to search:
 
-o  All text
+  -  All text
 
-o  Text of all Problems/Hypotheses/Methods/Data/Analyses/Discussion/Applications
+  -  Text of all Problems/Hypotheses/Methods/Data/Analyses/Discussion/Applications
 
-o  Text of titles only of above
+  -  Text of titles only of above
 
 * Visual representation of the information cloud (clustered by AI), zoomable
  
