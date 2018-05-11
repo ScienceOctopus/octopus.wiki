@@ -3,9 +3,13 @@ Octopus Features
 1. Front Page
  
 * Ability to search:
+
 o  All text
+
 o  Text of all Problems/Hypotheses/Methods/Data/Analyses/Discussion/Applications
+
 o  Text of titles only of above
+
 * Visual representation of the information cloud (clustered by AI), zoomable
  
 2. Individual element page (eg. viewing a hypothesis)
